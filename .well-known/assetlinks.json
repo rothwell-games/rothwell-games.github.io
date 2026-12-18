@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.rothwellgames.hammerprice",
+    "sha256_cert_fingerprints": ["25:7E:DF:2A:21:D7:9D:46:50:61:C1:41:B3:88:C2:10:F5:0A:DA:41:99:39:AD:E6:6E:36:40:1F:F7:E5:81:A0"]
+  }
+}]
